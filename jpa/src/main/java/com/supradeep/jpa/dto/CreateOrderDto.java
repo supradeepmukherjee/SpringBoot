@@ -1,9 +1,12 @@
 package com.supradeep.jpa.dto;
 
+import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 
-@Getter @Setter
+@Getter
+@Setter
 public class CreateOrderDto {
-    private String productName;
+    @NotNull(message = "productId is required")
+    private Long productId;
 }
