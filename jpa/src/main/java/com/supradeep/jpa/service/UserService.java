@@ -3,18 +3,14 @@ package com.supradeep.jpa.service;
 import com.supradeep.jpa.dto.CreateUserDto;
 import com.supradeep.jpa.dto.UserDto;
 import com.supradeep.jpa.entities.User;
+import com.supradeep.jpa.exception.EmailAlreadyExistsException;
 import com.supradeep.jpa.exception.UserNotFoundException;
 import com.supradeep.jpa.repository.UserRepository;
 import jakarta.transaction.Transactional;
 import lombok.AllArgsConstructor;
-import org.springframework.data.domain.Page;
-import org.springframework.data.domain.PageRequest;
-import org.springframework.data.domain.Pageable;
-import org.springframework.data.domain.Sort;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.stereotype.Service;
 
-import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
